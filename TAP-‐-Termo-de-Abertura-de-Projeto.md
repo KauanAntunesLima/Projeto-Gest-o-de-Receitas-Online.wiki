@@ -103,6 +103,8 @@ O projeto visa centralizar conteúdos informativos sobre culinária dentro de um
 | Modelagem Lógica do Banco        | 27/11/2025          |
 | Prototipação              | 27/11/2025 – 28/11/2025    |
 | Entrega da Documentação   | 28/11/2025                 |
+| Back-End      | 10/11/2025          |
+| Front-End       | 10/11/2025          |
 | Primeira Versão do Projeto | 10/12/2025                |
 ---
 
